@@ -10,7 +10,7 @@ A 3D recreation of Nobita's room, modelled and rendered with **Blender**. This r
 
 ### Room views
 
-| Isometric view | Evening lighting |
+| Isometric view | Evening Room |
 | --- | --- |
 | ![Isometric room render](previews/cut_Iso.png) | ![Evening room render](previews/evening_preview.png) |
 
@@ -24,7 +24,7 @@ A 3D recreation of Nobita's room, modelled and rendered with **Blender**. This r
 | --- | --- |
 | ![Cupboard detail](previews/cupboard.png) | ![Sheet detail](previews/sheet_close.png) |
 
-| Books | Room corner |
+| Books | Test Paper |
 | --- | --- |
 | ![Books detail](previews/books_preview.png) | ![Room corner detail](previews/zero_corner_preview.png) |
 
